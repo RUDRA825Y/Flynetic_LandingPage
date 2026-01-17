@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rudra Aviator Hacker - India's No.1 Signal Provider</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Background Video */
+    #myVideo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -2;
+      filter: blur(10px) brightness(0.6);
+      opacity: 0;
+      animation: fadeInVideo 2s ease-in forwards;
+    }
+
+    /* Overlay */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.35);
+      z-index: -1;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* Header */
+    .header {
+      text-align: center;
+      padding: 40px 20px;
+      animation: fadeInDown 1.5s ease-out;
+    }
+
+    .profile-image {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+     
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+      margin-bottom: 20px;
+      object-fit: cover;
+      animation: bounceIn 1.5s ease-out;
+      cursor: pointer;
+    }
+
+    /* Glowing Heading */
+    h1 {
+      font-size: 3.2em;
+      background: #fb93dc ;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      /* text-shadow: 0 0 15px rgba(255, 0, 255, 0.8); */
+      animation: 3s ease-in-out infinite alternate;
+    }
+
+    /* Glowing Tagline */
+    .tagline {
+      font-size: 1.6em;
+      margin-bottom: 30px;
+      color: #fff;
+      text-shadow: 0 0 15px #ff00ff, 0 0 25px #00ffff, 0 0 40px #ff6600;
+      animation: slideInLeft 1.2s ease-out, glowText 3s infinite alternate;
+    }
+
+    /* CTA Button */
+    .cta-button {
+      display: inline-block;
+      background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+      padding: 18px 50px;
+      font-size: 1.3em;
+      text-decoration: none;
+      border-radius: 50px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      transition: all 0.3s ease;
+      margin: 20px 0;
+      animation: pulse 2s infinite;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Countdown */
+    .countdown {
+      font-size: 1.2em;
+      margin-top: 20px;
+      opacity: 0.9;
+    }
+
+    /* Features Section */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 60px;
+      padding: 20px;
+    }
+
+    .feature-card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 40px 30px;
+      text-align: center;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      animation: fadeInUp 1s ease-out;
+      opacity: 0;
+      transform: translateY(50px);
+    }
+
+    .feature-card:hover {
+      transform: translateY(-10px);
+      background: rgba(255, 255, 255, 0.25);
+      box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+    }
+
+    .feature-icon {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.5em;
+      margin-bottom: 15px;
+    }
+
+    .feature-card p {
+      font-size: 1.1em;
+      line-height: 1.6;
+      opacity: 0.9;
+    }
+
+    /* Animations */
+    @keyframes fadeInVideo {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-100px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes bounceIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.3);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.05);
+      }
+      70% {
+        transform: scale(0.9);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    @keyframes pulse {
+      0%,
+      100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.05);
+      }
+    }
+
+    @keyframes glowText {
+      0% {
+        text-shadow: 0 0 15px #ff0080, 0 0 25px #00ffff, 0 0 40px #ff6600;
+      }
+      100% {
+        text-shadow: 0 0 25px #ff00ff, 0 0 35px #00ff99, 0 0 45px #ff3300;
+      }
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2.2em;
+      }
+      .tagline {
+        font-size: 1.2em;
+      }
+      .features {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <video autoplay muted loop id="myVideo">
+    <source src="BG_VIDEO.mp4" type="video/mp4" />
+  </video>
+
+  <div class="container">
+    <div class="header">
+      <img src="logo.jpg" alt="Rudra Aviator Hacker Logo" class="profile-image" id="profileImg" />
+      <h1>FLYNETIC (RUDRA YADAV)</h1>
+      <p class="tagline">India's No.1 Crash Game Signal Provider</p>
+      <a href="https://t.me/+2CxE1Qo1iRY4MTFl" class="cta-button" target="_blank" id="channelLink">Join Telegram Channel</a>
+      <p class="countdown" id="countdown">Redirecting in <span id="timer">15</span> seconds...</p>
+    </div>
+
+    <div class="features">
+      <div class="feature-card">
+        <div class="feature-icon">🎯</div>
+        <h3>Why Join Rudra Army?</h3>
+        <p>Start Earning with 99% Winning Accuracy! Our expert analysts provide signals with unparalleled precision.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💰</div>
+        <h3>Daily ₹5K+ Profit Guaranteed</h3>
+        <p>Consistent profits for our members, every single day.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">👥</div>
+        <h3>Trusted by 10,000+ Traders</h3>
+        <p>Join a thriving community of successful traders.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Real-Time Sure-shot Tips</h3>
+        <p>Get instant notifications for the best trading opportunities.</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Countdown
+    let timeLeft = 15;
+    const timerElement = document.getElementById('timer');
+    const countdown = setInterval(() => {
+      timeLeft--;
+      timerElement.textContent = timeLeft;
+      if (timeLeft <= 0) {
+        clearInterval(countdown);
+        const link = document.getElementById('channelLink').href;
+        if (link && link !== '#') {
+          window.location.href = link;
+        }
+      }
+    }, 1000);
+
+    // Profile Image Upload
+    const profileImg = document.getElementById('profileImg');
+    profileImg.addEventListener('click', () => {
+      const input = document.createElement('input');
+      input.type = 'file';
+      input.accept = 'image/*';
+      input.onchange = (e) => {
+        const file = e.target.files[0];
+        if (file) {
+          const reader = new FileReader();
+          reader.onload = (event) => {
+            profileImg.src = event.target.result;
+          };
+          reader.readAsDataURL(file);
+        }
+      };
+      input.click();
+    });
+
+    // Animate feature cards
+    const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -100px 0px' };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.feature-card').forEach((card) => {
+      observer.observe(card);
+    });
+  </script>
+</body>
+</html>
